@@ -1,0 +1,55 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.form__inner {
+  display: flex;
+  justify-content: space-between;
+  min-width: 330px;
+  padding: 10px;
+}
+
+.input {
+  width: -webkit-fill-available;
+  font-size: 1rem;
+}
+
+.search {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  min-width: 330px;
+  padding: 10px;
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.list__item {
+  display: flex;
+  justify-content: space-between;
+  border: 1px dashed transparent;
+}
+.list__item:focus,
+.list__item:hover {
+  border-color: blue;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+  line-height: 1rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.active {
+  background-color: blue;
+  color: white;
+}
